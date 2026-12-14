@@ -22,6 +22,12 @@
 
 > 说明：以上三项请替换为你真实完成过的项目，写清"问题—我的行动—产物—链接"。暂时没有的，保留"待补充"字样。
 
+## 认证
+
+- 2026-12 · Datawhale「AI+X 高校行」能力认证证书 · Datawhale Learner（证书编号 DW455-12061308）
+
+![Datawhale「AI+X 高校行」能力认证证书](datawhale-aix-certificate-2026-12.png)
+
 ## 联系我
 
 - 主页：https://jiangweijie-hdu.github.io
